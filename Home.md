@@ -1,1 +1,1 @@
-Welcome to the Loop wiki!
+Look to the right for pages
