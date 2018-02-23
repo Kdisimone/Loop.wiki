@@ -22,7 +22,7 @@
 * Everything alpha has EXCEPT the carb absorption multiplier is still 1.5x.
 * Draws from kdisimone/LoopKit "beta" branch
 
-
+******************
 Customizations listed above that require the use of a non-standard LoopKit (in other words, that aren't just Loop code changes alone)
 * remote temp targets from NS
 * adding an initial delay to the exponential insulin model
