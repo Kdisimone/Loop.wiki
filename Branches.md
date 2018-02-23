@@ -1,5 +1,8 @@
 # BRANCHES
 
+I have some customized branches of Loop app right now that are based on Loop 1.5.3dev.  I've been using these features for awhile and they are working well.  As with everything, read up first about what the differences are from the standard Loop app features. 
+
+
 ## Alpha:
 * remote temp targets are read and implemented from NS
 * watchface has pre-meal and workout targets (these will override NS temp targets if both exist at same time)
