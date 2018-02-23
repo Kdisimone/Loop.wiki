@@ -1,4 +1,4 @@
-I have some customized branches of Loop app right now that are based on Loop 1.5.3dev.  I've been using these features for awhile and they are working well.  As with everything, read up first about what the differences are from the standard Loop app features. 
+I have some customized branches of Loop app right now that are based on Loop 1.5.3dev.  I've been using these features for awhile and they are working well.  As with everything, read up first about what the differences are from the standard Loop app features. If you decide to build, use a new main app bundle id and test things out first to get comfy. These are not official Loop app features or code, so keep that in mind.
 
 ## ns-profile-update
 * automatic updating of NS profile when settings are changed on Loop app
