@@ -1,6 +1,6 @@
-Branch explanations:
+# BRANCHES
 
-Alpha:
+## Alpha:
 * remote temp targets are read and implemented from NS
 * watchface has pre-meal and workout targets (these will override NS temp targets if both exist at same time)
 * automatic updating of NS profile when settings are changed on Loop app
@@ -14,6 +14,16 @@ Alpha:
 * ios 11.0 or later required
 * draws from kdisimone/LoopKit "alpha" branch
 
-Production:
+## Production:
 * Everything alpha has plus a reduction of 1/2 the impact of neg iob (1/2 the rebound prediction) when basals are suspended
 * draws from kdisimone/LoopKit "production" branch
+
+## Beta
+* Everything alpha has EXCEPT the carb absorption multiplier is still 1.5x.
+* Draws from kdisimone/LoopKit "beta" branch
+
+
+Customizations listed above that require the use of a non-standard LoopKit (in other words, that aren't just Loop code changes alone)
+* remote temp targets from NS
+* adding an initial delay to the exponential insulin model
+* changing the carb absorption multiplier
