@@ -15,14 +15,22 @@ I have some customized branches of Loop app right now that are based on Loop 1.5
 ## basal-profiles
 * adds the ability to save three separate basal profiles in loop settings and choose which is active basal.  The names of the basal profiles are setup to match the pump's naming scheme for basal patterns, but will not automatically update between pump and Loop.  You'd still need to make them match manually.
 
-## alpha:
+## beta
+
 * all of the above branches features PLUS:
 
 * bolus guard is lowered to 55 (separate from suspend threshold)
-* Includes a reduction of the Carb Absorption multiplier to 1.2 (vs 1.5) to help with fiasp's quickness
 * Neutral temp basals are set and loop will not reuse existing basals (Loop pill will refresh in NS as a result)
 * Apple Watch will autofill recommended bolus amount to 100%
 * ios 11.0 or later required
+
+(Draws from kdisimone/LoopKit "beta" branch)
+
+## alpha:
+
+* all of the above beta branch features PLUS:
+
+* Includes a reduction of the Carb Absorption multiplier to 1.2 (vs 1.5) to help with fiasp's quickness
 
 (draws from kdisimone/LoopKit "alpha" branch because some of the changes require an updated LoopKit as well)
 
@@ -31,10 +39,6 @@ I have some customized branches of Loop app right now that are based on Loop 1.5
 
 (draws from kdisimone/LoopKit "production" branch)
 
-## Beta
-* Everything alpha has EXCEPT the carb absorption multiplier is still 1.5x.
-
-(Draws from kdisimone/LoopKit "beta" branch)
 
 ******************
 Customizations listed above that require the use of a non-standard LoopKit (in other words, that aren't just Loop code changes alone).  Only alpha, beta, and production branches have been already repointed in the cartfile to be an automatic build.
