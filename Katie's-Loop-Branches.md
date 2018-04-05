@@ -1,4 +1,16 @@
-I have some customized branches of Loop app right now that are based on Loop 1.5.3dev.  I've been using these features for awhile and they are working well.  As with everything, read up first about what the differences are from the standard Loop app features. If you decide to build, use a new main app bundle id and test things out first to get comfy. These are not official Loop app features or code, so keep that in mind.
+I have some customized branches of Loop app right now that are based on Loop 1.5.3dev.  I've been using these features for awhile and they are working well.  As with everything, read up first about what the differences are from the standard Loop app features. 
+
+If you decide to build, **use a new main app bundle id** for two reasons...
+
+1. The new versions support multiple basal profiles.  Loop apps with multiple basal profiles don't sit nicely when built on-top of old single-basal profile Loop apps.  Things won't work properly.  So, build with a new main app bundle ID the first time you build a multiple-basal profile loop app.
+
+2. Test things out first to get comfy. These are not official Loop app features or code, so keep that in mind.  If you end up not liking the new version, your old version will still be there to come back to this way.
+
+NOTE:  As a result of building with a fresh main app bundle ID, you will need to enter in your Loop settings again to the new loop app.  Future updates of these same multiple-basal-profile apps can use the same main bundle ID, in other words...you can update your spike-beta build in the future using the main app bundle ID that you used to build it in the first place.  And if you decide later that you want to try IRC-spike-beta...you can update using the same main app bundle ID.  It's just that first build of one of these branches that should be with a new ID.  
+
+Since iOS 11.3 was released, you will need Xcode 9.3 and OS X 10.13.2 (high sierra, at a minimum) to build...so you may need to update your Xcode and/or OS X.  Just an FYI.  As always, you can use the LoopDocs to help troubleshoot build errors.
+
+There are spike versions of the main feature branches, and they have the word spike in the name of the branch.  There are also a couple branches with IRC in the name.  Those are for testing a potential new Loop feature called [IRC](https://github.com/LoopKit/Loop/issues/695).  If you decide to use IRC branches, please please please read up on the feature first.  Thanks
 
 ## ns-profile-update
 * automatic updating of NS profile when settings are changed on Loop app
