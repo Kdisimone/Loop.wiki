@@ -19,7 +19,7 @@ There are spike versions of the main feature branches, and they have the word sp
 * NS's Loop pill will now display active BG targets and EventualBG outside the pill so that you don't have to click-to-read (you can revert back if you'd like...see Line 183 of Loop/Managers/NightscoutDataManager.swift for undo instructions)
 
 ## remote-temp-targets
-* remote temp targets are read and implemented from NS (any locally set pre-meal or Workout mode buttons on Loop will take precendence over the remote temp targets in NS, in case both exist at the same time)
+* remote temp targets are read and implemented from NS (any locally set pre-meal or Workout mode buttons on Loop will take precendence over the remote temp targets in NS, in case both exist at the same time). Note:  temp targets in NS must be entered in mg/dl
 
 ## insulin-delay
 * modified the exponential insulin curves to include a 10-min delay for fiasp to begin, 20-min delay for rapid-acting.  this accounts for the time it takes to administer the bolus, be absorbed by the body and begin working.
