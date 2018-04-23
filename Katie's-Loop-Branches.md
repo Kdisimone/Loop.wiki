@@ -32,6 +32,8 @@ Notes:
 
 5. The Looping iPhone must have access for the remote temp targets to work.  Loop will not be able to "see" remote temp targets being enacted/canceled unless the iPhone has cell coverage or wifi access and the NS site is working.
 
+6. The Looping iPhone will post a notification to the Looper that a remote temp target has been set, and the remote temp target will display on the BG chart in the main Loop display.
+
 ## insulin-delay
 * modified the exponential insulin curves to include a 10-min delay for fiasp to begin, 20-min delay for rapid-acting.  this accounts for the time it takes to administer the bolus, be absorbed by the body and begin working.
 
