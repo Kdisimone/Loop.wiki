@@ -2,11 +2,7 @@ Early note: Since iOS 11.4 was released, you will need Xcode 9.4 and OS X 10.13.
 
 I have some customized branches of Loop app right now that are based on Loop 1.5.7 dev.  I've been using these features for awhile and they are working well.  As with everything, read up first about what the differences are from the standard Loop app features. 
 
-NOTE:  As a result of building with a fresh main app bundle ID, you will need to enter in your Loop settings again to the new loop app.  Future updates of these same multiple-basal-profile apps can use the same main bundle ID, in other words...you can update your spike-beta build in the future using the main app bundle ID that you used to build it in the first place.  And if you decide later that you want to try IRC-spike-beta...you can update using the same main app bundle ID.  It's just that first build of one of these branches that should be with a new ID.  
-
-There are spike versions of the main feature branches, and they have the word spike in the name of the branch.  
-
-Delta branch includes:
+The Delta Branch is my newest customization.  (It is much like the previous IRC-beta branch.)
 
 ## Integral Retrospective Correction [IRC](https://github.com/LoopKit/Loop/issues/695)  Read up on it before building if you aren't familiar.  Also, you will need to click on your BG chart and turn on the sliders for both Retrospective Correction and Integra
 
