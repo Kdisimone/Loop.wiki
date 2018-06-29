@@ -14,13 +14,11 @@ I have some customized branches of Loop app right now that are based on Loop 1.5
 
 * Initial Insulin Delay: modified the exponential insulin curves to include a 10-min delay for fiasp to begin, 20-min delay for rapid-acting.  This accounts for the time it takes to administer the bolus, be absorbed by the body and begin working.
 
-*General Customizations
+* bolus guard is lowered to 55 (separate from suspend threshold)
 
-bolus guard is lowered to 55 (separate from suspend threshold)
+* Neutral temp basals are set and loop will not reuse existing basals (Loop pill will refresh in NS as a result)
 
-Neutral temp basals are set and loop will not reuse existing basals (Loop pill will refresh in NS as a result)
-
-Apple Watch will autofill recommended bolus amount to 100%
+* Apple Watch will autofill recommended bolus amount to 100%
 
 ## About Temp Targets
 
