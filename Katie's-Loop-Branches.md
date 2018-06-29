@@ -2,7 +2,7 @@ Early note: Since iOS 11.4 was released, you will need Xcode 9.4 and OS X 10.13.
 
 I have some customized branches of Loop app right now that are based on Loop 1.5.7 dev.  I've been using these features for awhile and they are working well.  As with everything, read up first about what the differences are from the standard Loop app features. 
 
-The Delta Branch is my newest customization.  (It is much like the previous IRC-beta branch.)
+## Delta Branch
 
 * Integral Retrospective Correction [IRC](https://github.com/LoopKit/Loop/issues/695)  Read up on it before building if you aren't familiar.  Also, you will need to click on your BG chart and turn on the sliders for both Retrospective Correction and Integral Retrospective Correction
 
@@ -11,6 +11,18 @@ The Delta Branch is my newest customization.  (It is much like the previous IRC-
 * expanded NS Loop pill info : NS's Loop pill will now display active BG targets and EventualBG outside the pill so that you don't have to click-to-read (you can revert back if you'd like...see Line 183 of Loop/Managers/NightscoutDataManager.swift for undo instructions)
 
 * Temp Targets are read and implemented from NS 
+
+* Initial Insulin Delay: modified the exponential insulin curves to include a 10-min delay for fiasp to begin, 20-min delay for rapid-acting.  This accounts for the time it takes to administer the bolus, be absorbed by the body and begin working.
+
+*General Customizations
+
+bolus guard is lowered to 55 (separate from suspend threshold)
+
+Neutral temp basals are set and loop will not reuse existing basals (Loop pill will refresh in NS as a result)
+
+Apple Watch will autofill recommended bolus amount to 100%
+
+## About Temp Targets
 
 Notes:
 1. Any locally set overrides for Pre-meal or Workout mode buttons on Loop will take precendence over the remote temp targets in NS, in case both exist at the same time. 
@@ -25,21 +37,14 @@ Notes:
 
 6. The Looping iPhone will post a notification to the Looper that a remote temp target has been set, and the remote temp target will display on the BG chart in the main Loop display.
 
-* Initial Insulin Delay: modified the exponential insulin curves to include a 10-min delay for fiasp to begin, 20-min delay for rapid-acting.  This accounts for the time it takes to administer the bolus, be absorbed by the body and begin working.
 
-*General Customizations
-bolus guard is lowered to 55 (separate from suspend threshold)
-Neutral temp basals are set and loop will not reuse existing basals (Loop pill will refresh in NS as a result)
-Apple Watch will autofill recommended bolus amount to 100%
 
-(side note for others: Draws from kdisimone/LoopKit "delta-remote" branch)
-
-******************
-Customizations listed above that require the use of a non-standard LoopKit (in other words, that aren't just Loop code changes alone).  Only alpha, beta, and production branches have been already repointed in the cartfile to be an automatic build.
+*****************
+Some customizations listed above that require the use of a non-standard LoopKit (in other words, that aren't just Loop code changes alone).
 * delta
 * remote-temp-targets
 * initial-delay
 
 (Work in Progress...not done yet)
-## Multiple Basal Profiles
-* adds the ability to save three separate basal profiles in loop settings and choose which is active basal.  The names of the basal profiles are setup to match the pump's naming scheme for basal patterns, but will not automatically update between pump and Loop.  You'd still need to make them match manually.  If you decide to build a delta-profiles, **use a new main app bundle id** because Loop apps with multiple basal profiles don't sit nicely when built on-top of old single-basal profile Loop apps.  Things won't work properly.  So, build with a new main app bundle ID the first time you build a multiple-basal profile loop app.
+* Multiple Basal Profiles  
+adds the ability to save three separate basal profiles in loop settings and choose which is active basal.  The names of the basal profiles are setup to match the pump's naming scheme for basal patterns, but will not automatically update between pump and Loop.  You'd still need to make them match manually.  If you decide to build a delta-profiles, **use a new main app bundle id** because Loop apps with multiple basal profiles don't sit nicely when built on-top of old single-basal profile Loop apps.  Things won't work properly.  So, build with a new main app bundle ID the first time you build a multiple-basal profile loop app.
