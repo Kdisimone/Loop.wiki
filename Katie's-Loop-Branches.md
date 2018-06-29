@@ -4,13 +4,13 @@ I have some customized branches of Loop app right now that are based on Loop 1.5
 
 The Delta Branch is my newest customization.  (It is much like the previous IRC-beta branch.)
 
-## Integral Retrospective Correction [IRC](https://github.com/LoopKit/Loop/issues/695)  Read up on it before building if you aren't familiar.  Also, you will need to click on your BG chart and turn on the sliders for both Retrospective Correction and Integra
+* Integral Retrospective Correction [IRC](https://github.com/LoopKit/Loop/issues/695)  Read up on it before building if you aren't familiar.  Also, you will need to click on your BG chart and turn on the sliders for both Retrospective Correction and Integral Retrospective Correction
 
-## automatic updating of NS profile when settings are changed in Loop app
+* automatic updating of NS profile when settings are changed in Loop app
 
-## expanded NS Loop pill info : NS's Loop pill will now display active BG targets and EventualBG outside the pill so that you don't have to click-to-read (you can revert back if you'd like...see Line 183 of Loop/Managers/NightscoutDataManager.swift for undo instructions)
+* expanded NS Loop pill info : NS's Loop pill will now display active BG targets and EventualBG outside the pill so that you don't have to click-to-read (you can revert back if you'd like...see Line 183 of Loop/Managers/NightscoutDataManager.swift for undo instructions)
 
-## Temp Targets are read and implemented from NS 
+* Temp Targets are read and implemented from NS 
 
 Notes:
 1. Any locally set overrides for Pre-meal or Workout mode buttons on Loop will take precendence over the remote temp targets in NS, in case both exist at the same time. 
@@ -25,12 +25,12 @@ Notes:
 
 6. The Looping iPhone will post a notification to the Looper that a remote temp target has been set, and the remote temp target will display on the BG chart in the main Loop display.
 
-## Initial Insulin Delay: modified the exponential insulin curves to include a 10-min delay for fiasp to begin, 20-min delay for rapid-acting.  This accounts for the time it takes to administer the bolus, be absorbed by the body and begin working.
+* Initial Insulin Delay: modified the exponential insulin curves to include a 10-min delay for fiasp to begin, 20-min delay for rapid-acting.  This accounts for the time it takes to administer the bolus, be absorbed by the body and begin working.
 
-## General Customizations
-* bolus guard is lowered to 55 (separate from suspend threshold)
-* Neutral temp basals are set and loop will not reuse existing basals (Loop pill will refresh in NS as a result)
-* Apple Watch will autofill recommended bolus amount to 100%
+*General Customizations
+bolus guard is lowered to 55 (separate from suspend threshold)
+Neutral temp basals are set and loop will not reuse existing basals (Loop pill will refresh in NS as a result)
+Apple Watch will autofill recommended bolus amount to 100%
 
 (side note for others: Draws from kdisimone/LoopKit "delta-remote" branch)
 
