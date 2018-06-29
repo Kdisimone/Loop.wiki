@@ -28,7 +28,7 @@ Everything delta has, but for Spike users
 
 This branch has all the features of Delta branch listed above, plus support for multiple basal profiles.  The user can save three separate basal profiles in Loop settings and must choose which is the active basal.  The names of the basal profiles are setup to match the pump's naming scheme for basal patterns, but will not automatically update between pump and Loop.  You'd still need to make them match manually.  If you decide to build a delta-profiles, **use a new main app bundle id** because Loop apps with multiple basal profiles don't sit nicely when built on-top of old single-basal profile Loop apps.  Things won't work properly.  So, build with a new main app bundle ID the first time you build a multiple-basal profile loop app.
 
-## About Temp Targets
+## About remote Temp Targets from NS
 
 Notes:
 1. Any locally set overrides for Pre-meal or Workout mode buttons on Loop will take precendence over the remote temp targets in NS, in case both exist at the same time. 
