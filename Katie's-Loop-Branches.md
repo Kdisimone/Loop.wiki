@@ -10,7 +10,7 @@ I have some customized branches of Loop app right now that are based on Loop 1.5
 
 * expanded NS Loop pill info : NS's Loop pill will now display active BG targets and EventualBG outside the pill so that you don't have to click-to-read (you can revert back if you'd like...see Line 183 of Loop/Managers/NightscoutDataManager.swift for undo instructions)
 
-* Temp Targets are read and implemented from NS 
+* Temp Targets are read and implemented from NS...please read additional info in section below.
 
 * Initial Insulin Delay: modified the exponential insulin curves to include a 10-min delay for fiasp to begin, 20-min delay for rapid-acting.  This accounts for the time it takes to administer the bolus, be absorbed by the body and begin working.
 
