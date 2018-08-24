@@ -1,0 +1,45 @@
+Early note: Since iOS 11.4 was released, you will need Xcode 9.4 and OS X 10.13.2 (high sierra, at a minimum) to build...so you may need to update your Xcode and/or OS X.  Just an FYI.  As always, you can use the LoopDocs to help troubleshoot build errors.
+
+I have some customized branches of Loop app right now that are based on Loop 1.9.  I've been using these features for awhile and they are working well.  As with everything, read up first about what the differences are from the standard Loop app features. 
+
+## Katie
+
+* Integral Retrospective Correction [IRC](https://github.com/LoopKit/Loop/issues/695)  Read up on it before building if you aren't familiar.  Also, you will need to click on your BG chart and turn on the sliders for both Retrospective Correction and Integral Retrospective Correction
+
+* Automatic updating of NS profile when settings are changed in Loop app
+
+* expanded NS Loop pill info : NS's Loop pill will now display active BG targets and EventualBG outside the pill so that you don't have to click-to-read (you can revert back if you'd like...see Line 183 of Loop/Managers/NightscoutDataManager.swift for undo instructions)
+
+* Temp Targets are read and implemented from NS...**_please read additional info in section below_.**
+
+* Initial Insulin Delay: modified the exponential insulin curves to include a 10-min delay for fiasp to begin, 20-min delay for rapid-acting.  This accounts for the time it takes to administer the bolus, be absorbed by the body and begin working.
+
+* Bolus guard is lowered to 55 (separate from suspend threshold)
+
+* Neutral temp basals are set and loop will not reuse existing basals (Loop pill will refresh in NS as a result)
+
+* Apple Watch will autofill recommended bolus amount to 100%
+
+## katie-spike 
+
+Everything delta has, but for Spike users.
+
+## spike-master
+
+Loop Master v1.9 with only edits for Spike users.  Does not include any of "katie's" edits
+
+## About Remote Temp Targets from NS
+
+Notes:
+1. Any locally set overrides for Pre-meal or Workout mode buttons on Loop will take precendence over the remote temp targets in NS, in case both exist at the same time. 
+
+2. To use remote temp targets in Loop/NS, you will need to add "openaps" (no quotes) to your ENABLE line in your heroku settings (you should also already have careportal on that same line if you are using Loop...both of those are needed for remote temp targets to work).  Then, to implement a remote temp target, you will go to your NS careportal (the plus sign up in the righthand corner) and select "temporary target" from the dropdown menu in the "Event Type".  
+
+3. Temporary Targets must be entered in units of mg/dl in NS...that's just how NS works for now.
+
+4. Ignore the override correction range line in Loop that says "Nightscout" in terms of function...it is merely displaying the last implemented remote temp target.  It is **display only**.
+
+5. The Looping iPhone must have access for the remote temp targets to work.  Loop will not be able to "see" remote temp targets being enacted/canceled unless the iPhone has cell coverage or wifi access and the NS site is working.
+
+6. The Looping iPhone will post a notification to the Looper that a remote temp target has been set, and the remote temp target will display on the BG chart in the main Loop display.
+
