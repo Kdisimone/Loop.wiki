@@ -20,6 +20,8 @@ I have some customized branches of Loop app right now that are based on Loop 1.9
 
 * Apple Watch will autofill recommended bolus amount to 100%
 
+* Japanese translation
+
 ## katie-x15fix
 
 Everything katie has, but with a fix for x15 users who are getting an incorrect "bolus may not have succeeded" notification.  See more about the issue [here](https://github.com/LoopKit/Loop/issues/587)
