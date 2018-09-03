@@ -20,13 +20,17 @@ I have some customized branches of Loop app right now that are based on Loop 1.9
 
 * Apple Watch will autofill recommended bolus amount to 100%
 
+## katie-x15fix
+
+Everything katie has, but with a fix for x15 users who are getting an incorrect "bolus may not have succeeded" notification.  See more about the issue [here](https://github.com/LoopKit/Loop/issues/587)
+
 ## katie-spike 
 
-Everything delta has, but for Spike users.
+Everything katie has, but for Spike users.
 
 ## spike-master
 
-Loop Master v1.9 with only edits for Spike users.  Does not include any of "katie's" edits
+Loop Master v1.9 with only edits for Spike users.  Does not include any of "katie" features
 
 ## About Remote Temp Targets from NS
 
@@ -42,4 +46,3 @@ Notes:
 5. The Looping iPhone must have access for the remote temp targets to work.  Loop will not be able to "see" remote temp targets being enacted/canceled unless the iPhone has cell coverage or wifi access and the NS site is working.
 
 6. The Looping iPhone will post a notification to the Looper that a remote temp target has been set, and the remote temp target will display on the BG chart in the main Loop display.
-
