@@ -1,6 +1,11 @@
 Early note: Since iOS 11.4 was released, you will need Xcode 9.4 and OS X 10.13.2 (high sierra, at a minimum) to build...so you may need to update your Xcode and/or OS X.  Just an FYI.  As always, you can use the LoopDocs to help troubleshoot build errors.
 
-I have some customized branches of Loop app right now that are based on Loop 1.9.  I've been using these features for awhile and they are working well.  As with everything, read up first about what the differences are from the standard Loop app features. 
+I have some customized branches of Loop app right now that are based on Loop 1.9.1  I've been using these features for awhile and they are working well.  As with everything, read up first about what the differences are from the standard Loop app features. 
+
+These are the following branches that are stable:  katie, katie-x15fix, katie-spike, spike-master
+
+Do not play around with my other branches, as those are frequently just testing things out and may have undesireable "half-way" done things in there.
+
 
 ## Katie
 
@@ -20,7 +25,9 @@ I have some customized branches of Loop app right now that are based on Loop 1.9
 
 * Apple Watch will autofill recommended bolus amount to 100%
 
-* Japanese translation
+* Ability to use a "pink" pump color when pairing a new pump
+
+* A fix for the meter BG (red dot) getting uploaded to Nightscout again if you are using a Contour Next meter linked to your Medtronic Pump.  Note for mmol users:  The red dot will display properly as a mmol value on the graph in NS, but if you hover over the red dot, the BG value will display in mg/dL currently.  This is just the way it is right now.  Haven't gotten around to fixing it...but at least the red dot is back and a value you can interpret is back.
 
 ## katie-x15fix
 
@@ -32,7 +39,7 @@ Everything katie has, but for Spike users.
 
 ## spike-master
 
-Loop Master v1.9 with only edits for Spike users.  Does not include any of "katie" features
+Loop Master v1.9.1 with only edits for Spike users.  Does not include any of "katie" features.  This just a plain Loop Master v1.9.1 with spike enabled.  
 
 ## About Remote Temp Targets from NS
 
