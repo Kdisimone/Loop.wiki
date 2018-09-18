@@ -1,6 +1,6 @@
-Early note: Since iOS 11.4 was released, you will need Xcode 9.4 and OS X 10.13.2 (high sierra, at a minimum) to build...so you may need to update your Xcode and/or OS X.  Just an FYI.  As always, you can use the LoopDocs to help troubleshoot build errors.
+Early note: Since iOS 12 was released, you will need Xcode 10 and macOS 10.13.6 to build...so you may need to update your Xcode and/or macOS.  Just an FYI.  As always, you can use the LoopDocs to help troubleshoot build errors.
 
-I have some customized branches of Loop app right now that are based on Loop 1.9.1  I've been using these features for awhile and they are working well.  As with everything, read up first about what the differences are from the standard Loop app features. 
+I have some customized branches of Loop app right now that are based on Loop 1.9.2  I've been using these features for awhile and they are working well.  As with everything, read up first about what the differences are from the standard Loop app features. 
 
 These are the following branches that are stable:  katie, katie-x15fix, katie-spike, spike-master
 
