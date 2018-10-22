@@ -6,7 +6,7 @@ These are the following branches that are stable:  katie, katie-x15-fix, katie-s
 
 Do not play around with my other branches (including master), as those are frequently just testing things out and may have undesirable "half-way" done things in there.
 
-![download help](https://github.com/kdisimone/images/download.png)
+![download help](https://github.com/kdisimone/images/blob/master/download.png)
 
 ## Katie
 
