@@ -4,7 +4,7 @@ I have some customized branches of Loop app right now that are based on Loop 1.9
 
 These are the following branches that are stable:  katie, katie-x15-fix, katie-spike, spike-master
 
-Do not play around with my other branches (including master), as those are frequently just testing things out and may have undesirable "half-way" done things in there.
+Do not play around with my other branches (including master), as those are frequently just testing things out and may have undesirable "half-way" done things in there.  Follow the directions on the photo below.  The screen below can be found by clicking [here](https://github.com/kdisimone/Loop)
 
 ![download help](https://github.com/kdisimone/images/blob/master/download.png)
 
