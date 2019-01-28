@@ -16,6 +16,12 @@ Do not play around with my other branches (including master), as those are frequ
 
 * expanded NS Loop pill info : NS's Loop pill will now display active BG targets and EventualBG outside the pill so that you don't have to click-to-read
 
+* Initial Insulin Delay: modified the exponential insulin curves to include a 10-min delay for fiasp to begin, 20-min delay for rapid-acting.  This accounts for the time it takes to administer the bolus, be absorbed by the body and begin working.
+
+* Bolus guard is lowered to 55 (separate from suspend threshold)
+
+* Neutral temp basals are set and loop will not reuse existing basals (Loop pill will refresh in NS as a result)
+
 * Temp Targets are read and implemented from NS...**_please read additional info in section below_.**
 
 * Apple Watch will autofill recommended bolus amount to 100%
