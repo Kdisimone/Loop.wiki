@@ -1,4 +1,4 @@
-Early note: Since iOS 12 was released, you will need Xcode 10.1 and macOS 10.13.6 to build...so you may need to update your Xcode and/or macOS. Just an FYI. As always, you can use the LoopDocs to help troubleshoot build errors.
+Early note: Since iOS 12 was released, you will need (at a minimum) Xcode 10.1 and macOS 10.13.6 to build...so you may need to update your Xcode and/or macOS. Just an FYI. As always, you can use the LoopDocs to help troubleshoot build errors.
 
 I have a customized branch of Loop app right now that is based on Loop 1.9.4. As with everything, read up first about what the differences are from the standard Loop app features. 
 
