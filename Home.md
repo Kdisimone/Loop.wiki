@@ -4,7 +4,9 @@ I have a customized branch of Loop app right now that is based on Loop 1.9.4. As
 
 **These are the following branches that are stable:  anna, anna-spike, anna-x15-fix, anna-spike-x15-fix** 
 
-Do not play around with my other branches (including master), as those are frequently just testing things out and may have undesirable "half-way" done things in there.  Follow the directions on the photo below.  The screen below can be found by clicking [here](https://github.com/kdisimone/Loop)
+Do not play around with my other branches (including master), as those are frequently just testing things out and may have undesirable "half-way" done things in there.  Follow the directions on the photo below.  The screen below can be found by clicking [here](https://github.com/kdisimone/Loop). 
+
+NOTE: You will more than likely need to do a `carthage update` before building...I believe you'll likely get red build errors without it the first time through. You can follow the directions for `carthage build` [here](https://loopkit.github.io/loopdocs/setup/build/build_errors/#build-failed-in-frameworks).
 
 ![download help](https://github.com/kdisimone/images/blob/master/download.png)
 
