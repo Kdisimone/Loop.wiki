@@ -2,7 +2,7 @@ Early note: Since iOS 12 was released, you will need Xcode 10.1 and macOS 10.13.
 
 I have a customized branch of Loop app right now that is based on Loop 1.9.4. As with everything, read up first about what the differences are from the standard Loop app features. 
 
-These are the following branches that are stable:  anna, anna-spike 
+These are the following branches that are stable:  anna, anna-spike, anna-x15-fix, anna-spike-x15-fix 
 
 Do not play around with my other branches (including master), as those are frequently just testing things out and may have undesirable "half-way" done things in there.  Follow the directions on the photo below.  The screen below can be found by clicking [here](https://github.com/kdisimone/Loop)
 
@@ -31,7 +31,14 @@ Do not play around with my other branches (including master), as those are frequ
 ## Anna-Spike
 
 Everything that Anna has, plus the ability to select Spike app as a cgm source. 
+
+## Anna-x15-fix
+
+Everything that Anna has, plus a little fix for the people who own x15 pumps that give an incorrect bolusing error warning notification on every bolus.
+
+## Anna-spike-x15-fix
   
+Everything that Anna-spike has, plus a little fix for the people who own x15 pumps that give an incorrect bolusing error warning notification on every bolus.
 
 ## About Remote Temp Targets from NS
 
