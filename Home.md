@@ -1,8 +1,8 @@
 Early note: Since iOS 12 was released, you will need (at a minimum) Xcode 10.1 and macOS 10.13.6 to build...so you may need to update your Xcode and/or macOS. Just an FYI. As always, you can use the LoopDocs to help troubleshoot build errors.
 
-I have a customized branch of Loop app right now that is based on Loop 1.9.4. As with everything, read up first about what the differences are from the standard Loop app features. 
+I have a customized branches of Loop app right now that are based on Loop 1.9.4. As with everything, read up first about what the differences are from the standard Loop app features. 
 
-**These are the following branches that are stable:  anna, anna-spike, anna-x15-fix, anna-spike-x15-fix** 
+**These are the following branches that are available:  anna, anna-spike, anna-x15-fix, anna-spike-x15-fix** 
 
 Do not play around with my other branches (including master), as those are frequently just testing things out and may have undesirable "half-way" done things in there.  Follow the directions on the photo below.  The screen below can be found by clicking [here](https://github.com/kdisimone/Loop). 
 
