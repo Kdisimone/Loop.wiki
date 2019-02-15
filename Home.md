@@ -37,6 +37,8 @@ Download it [here](https://github.com/Kdisimone/Loop/archive/override-mode.zip)
 
 * Temporary Override Presets. [Watch this video to understand them.](https://www.youtube.com/watch?v=GCYPTHVQERs) You will still need to use good sense with these. Please make an effort to validate your settings are reasonable and ease in responsibly to using this new feature.
 
+READY FOR THE TEST THAT YOU READ THIS PAGE? You will have to confirm the emoji and name of the override preset in order for the "save" button on the preset to be active. If you post in Looped group that you are not able to save your preset, I will send you back to this page in shame and say "You didn't read the wiki, did you?". Make sure you tap on all those little fields in the preset in order to get that "save" button active and blue.  
+
 * Integral Retrospective Correction [IRC](https://github.com/LoopKit/Loop/issues/695)  Read up on it before building if you aren't familiar.  Also, you will need to click on your BG chart turn on the slider for Integral Retrospective Correction if you want it on.
 
 * Automatic updating of NS profile when settings are changed in Loop app
