@@ -27,13 +27,13 @@ NOTE: You will more than likely need to do a `carthage update` before building..
 
 ![download help](https://github.com/kdisimone/images/blob/master/download.png)
 
-## Override-mode
+## Branch: Override-mode
 
 This is a clean version of Loop v1.9.5dev with the Temporary Override Presets feature merged in. This has none of the features that my branches have had in the past...it is simply a clean version with override presets.
 
 Download it [here](https://github.com/Kdisimone/Loop/archive/override-mode.zip)
 
-## Holly
+## Branch: Holly
 
 * Temporary Override Presets. [Watch this video to understand them.](https://www.youtube.com/watch?v=GCYPTHVQERs) You will still need to use good sense with these. Please make an effort to validate your settings are reasonable and ease in responsibly to using this new feature.
 
@@ -59,13 +59,13 @@ READY FOR THE TEST THAT YOU READ THIS PAGE? You will have to confirm the emoji a
 
 click [here](https://github.com/Kdisimone/Loop/archive/holly.zip) to download 
 
-## Holly-Spike
+## Branch: Holly-Spike
 
 Everything that Holly has, plus the ability to select Spike app as a cgm source. 
 
 click [here](https://github.com/Kdisimone/Loop/archive/holly-spike.zip) to download 
 
-## Spike-Master
+## Branch: Spike-Master
 
 Spike-master is actually just Loop v1.9.4 master release with Spike integration. It doesn't have any of the Temporary Override Presets. I mention it for people who want a plain Loop-with-Spike build.
 
