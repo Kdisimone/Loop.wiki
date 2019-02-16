@@ -43,7 +43,7 @@ READY FOR THE TEST THAT YOU READ THIS PAGE? You will have to confirm the emoji a
 
 * Automatic updating of NS profile when settings are changed in Loop app
 
-* expanded NS Loop pill info : NS's Loop pill will now display active BG targets and EventualBG outside the pill so that you don't have to click-to-read.  A NEW feature in the Loop pill is a "M" showing the override multiplier when it is active. So if Loop app has an override active, the M value will be the override multiplier. For example, a 120% overall insulin needs preset active will display "M:1.20" in the Loop pill. If no override is active, no M will be displayed.
+* expanded NS Loop pill info : NS's Loop pill will now display active BG targets and EventualBG outside the pill so that you don't have to click-to-read.  A NEW feature in the Loop pill is a "O" showing the override's overall insulin needs adjustment when it is active. So if Loop app has an override active, the O value will be the override multiplier. For example, a 120% overall insulin needs preset active will display "O:120%" in the Loop pill. If no override is active, no "O" will be displayed.
 
 * Initial Insulin Delay: modified the exponential insulin curves to include a 10-min delay for fiasp to begin, 20-min delay for rapid-acting.  This accounts for the time it takes to administer the bolus, be absorbed by the body and begin working.
 
