@@ -23,7 +23,7 @@ These new branches are much like the Anna series of branches except they include
 
 Do not play around with my other branches (including master) *unless there is a page in that right-hand sidebar describing them specifically* , as those are frequently just testing things out and may have undesirable "half-way" done things in there.  Follow the directions on the photo below, or I've included direct download links in the descriptions below now.  The screen below can be found by clicking [here](https://github.com/kdisimone/Loop). 
 
-NOTE: You will more than likely need to do a `carthage update` before building...I believe you'll likely get red build errors without it the first time through. You can follow the directions for `carthage build` [here](https://loopkit.github.io/loopdocs/setup/build/build_errors/#build-failed-in-frameworks).
+NOTE: IF you get an error after you try building, please make sure to check the error message and compare with the Build Errors help pages. Match your error message with the ones in the pages and you'll find a solution to implement.
 
 ![download help](https://github.com/kdisimone/images/blob/master/download.png)
 
