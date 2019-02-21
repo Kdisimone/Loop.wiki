@@ -17,7 +17,7 @@ Early note: Since iOS 12 was released, you will need (at a minimum) Xcode 10.1 a
 ## What is new?
 I have a set of customized branches of Loop app right now that are based on Loop v1.9.5dev (as of today February 15, 2019). As of today, Loop v1.9.5dev is actually pretty much equal with Loop v1.9.4 so I feel comfortable basing on dev right now as it stands right now because it should be functionally as stable as v1.9.4. You will notice that the standard Retrospective Correction is on by default and now no longer an optional slider, just FYI.
 
-**These are the following branches that are available:  override-mode, holly, holly-spike, spike-master
+**These are the following branches that are available:  override-mode, holly, holly-spike, holly-x15fix, spike-master
 
 These new branches are much like the Anna series of branches except they include the Temporary Override Presets as show in [this video](https://www.youtube.com/watch?v=GCYPTHVQERs).
 
@@ -64,6 +64,12 @@ click [here](https://github.com/Kdisimone/Loop/archive/holly.zip) to download
 Everything that Holly has, plus the ability to select Spike app as a cgm source. 
 
 click [here](https://github.com/Kdisimone/Loop/archive/holly-spike.zip) to download 
+
+## Branch: Holly-x15fix
+
+Everything that Holly has, plus a fix for the errant "bolus may have failed" message that appears on some x15 model MDT pumps.  
+
+click [here](https://github.com/Kdisimone/Loop/archive/holly-x15fix.zip) to download 
 
 ## Branch: Spike-Master
 
