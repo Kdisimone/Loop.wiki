@@ -2,7 +2,7 @@ Early note: Since iOS 12 was released, you will need (at a minimum) Xcode 10.1 a
 
 I have a customized branches of Loop app right now that are based on Loop 1.9.4. As with everything, read up first about what the differences are from the standard Loop app features.
 
-These are the following branches that are available: anna
+These are the following branches that are available: anna, spike-master
 
 Do not play around with my other branches (including master), as those are frequently just testing things out and may have undesirable "half-way" done things in there. Follow the directions on the photo below. The screen below can be found by clicking here.
 
@@ -28,6 +28,10 @@ NOTE: You may need to do a `carthage update` before building... You can follow t
 * Apple Watch will autofill recommended bolus amount to 100%
 
 * A fix for the meter BG (red dot) getting uploaded to Nightscout again if you are using a Contour Next meter linked to your Medtronic Pump. Note for mmol users: The red dot will display properly as a mmol value on the graph in NS, but if you hover over the red dot, the BG value will display in mg/dL currently. This is just the way it is right now. Haven't gotten around to fixing it...but at least the red dot is back and a value you can interpret is back.
+
+## spike-master
+
+Plain version of Loop 1.9.4 master with Spike integration done for you. None of the Anna branch features, to be clear.
 
 ## About Remote Temp Targets from NS
 Notes:
