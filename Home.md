@@ -8,6 +8,8 @@ Do not play around with my other branches (including master), as those are frequ
 
 NOTE: You may need to do a `carthage update` before building... You can follow the directions in the LoopDocs Build Errors page if you run into problems.
 
+![](https://github.com/kdisimone/images/raw/master/download.png)
+
 ## Anna
 * Integral Retrospective Correction IRC Read up on it before building if you aren't familiar. Also, you will need to click on your BG chart turn on the slider for Integral Retrospective Correction if you want it on. Retrospective Correction will automatically be turned on in my Anna branch.
 
