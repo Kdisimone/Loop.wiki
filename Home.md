@@ -31,7 +31,7 @@ NOTE: You may need to do a `carthage update` before building... You can follow t
 
 ## spike-master
 
-Plain version of Loop 1.9.4 master with Spike integration done for you. None of the Anna branch features, to be clear.
+Spike integrations have been removed. Sorry.
 
 ## About Remote Temp Targets from NS
 Notes:
