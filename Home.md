@@ -36,6 +36,11 @@ I have customized branches of Loop app right now that are based on Loop's curren
 
 ## Jojo-x15-fix
 
+[Download Jojo-x15-fix branch](https://github.com/Kdisimone/Loop/archive/jojo-x15-fix.zip)
+
+If you have one of the x15 medtronic pumps that produce an errant "Bolus may have failed" message at each successful bolus...you can use this branch to suppress that errant message. Otherwise, this is exactly the same as the other Jojo branch stuff listed above.
+
+
 ## About Remote Overrides from NS
 Notes:
 
