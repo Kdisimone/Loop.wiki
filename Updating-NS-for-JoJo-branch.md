@@ -59,6 +59,8 @@ ALL DONE
 
 ***
 
+![](https://github.com/Kdisimone/images/blob/master/IMG_3949.PNG)
+
 So what is new with the updated NS and JoJo?
 
 1. For podders, the pump reservoir will display `50+` rather than nothing when pod is over 50 units full
