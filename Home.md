@@ -6,7 +6,7 @@ _My branches are in **no way** to be considered official Loop releases or relate
 
 ***
 
-I have customized branches of Loop app right now that are based on Loop's current omnipod-testing branch. Anna has been running a version of this branch for about a month and some of my tester-friends have also been voluntarily testing out the branch for awhile, too. Doesn't mean there couldn't be bugs, but I'm comfortable sharing now.  As with everything, read up first about what the differences are from the standard Loop app features. These are the following branches available: jojo, jojo-x15-fix
+I have customized branches of Loop app right now that are based on Loop's current omnipod-testing branch. My daughter has been running a version of this branch for about a month and some of my tester-friends have also been voluntarily testing out the branch for awhile, too. Doesn't mean there couldn't be bugs, but I'm comfortable sharing now.  As with everything, read up first about what the differences are from the standard Loop app features. These are the following branches available: jojo, jojo-x15-fix
 
 **Do not play around with my other branches (including master), as those are frequently just testing things out and may have undesirable "half-way" done things in there.**
 
