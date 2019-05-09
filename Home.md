@@ -2,7 +2,7 @@ Early note: Since iOS 12.1 was released, you will need (at a minimum) Xcode 10.2
 
 ***
 
-_My branches are in **no way** to be considered official Loop releases or related to anything Tidepool Loop._ These are just me as a mom looking to make DIY tweaks to Loop for things that I consider helpful for my daughter. The work in my branches are begged, borrowed, and cloned from many others in the DIY community...special thanks in Jojo branch development to Michael Pangburn, Ken Stack, Jason Calabrese, Dragan Maksimovic, and Jan Dittmer. They are responsible for the work in the non-standard features that are contained in my JoJo branch. I simply pieced their work together in one place.
+_My branches are in **no way** to be considered official Loop releases or related to anything Tidepool Loop._ These are just me as a mom looking to make DIY tweaks to Loop for things that I consider helpful for my daughter. The work in my branches are begged, borrowed, and cloned from many others in the DIY community...special thanks in Jojo branch development to Michael Pangburn, Ken Stack, Jason Calabrese, Dragan Maksimovic, and Jan Dittmer. They are responsible for the work in the non-standard features that are contained in my JoJo branch. I simply pieced their various work products together in one place.
 
 ***
 
