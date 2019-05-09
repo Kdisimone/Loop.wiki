@@ -26,7 +26,7 @@ I have customized branches of Loop app right now that are based on Loop's curren
 
 * Bolus guard is lowered to 55 (separate from suspend threshold) [Thanks to ?? can't remember, I've had this going for a very long time]
 
-* Remote Temp Overrides implemented from NS...**please read additional info in section below**. [Thanks Ken for this work]
+* Remote Temp Overrides implemented from NS...**please read additional info in section below**. [Thanks Ken and Jason for this work]
 
 * Apple Watch will autofill recommended bolus amount to 100% [Thanks swift for making this easy to change on my own]
 
