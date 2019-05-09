@@ -9,9 +9,13 @@ If you are using the JoJo branch and want to see the new pill layout...you will 
 ## Add override to your ENABLE line
 
 Login to your Heroku site.
+
 Click on the Settings tab
+
 Click on the `reveal config vars` box
+
 Scroll down to the `ENABLE` row and click the pencil on the right side
+
 Add the word `override` to the line and save the edit (do not use commas, do not let autocorrect make that two words)
 
 
