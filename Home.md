@@ -37,7 +37,7 @@ I have customized branches of Loop app right now that are based on Loop's curren
 ## About Remote Overrides from NS
 Notes:
 
-* Any locally-set overrides for Pre-meal or Override mode buttons on Loop will take precedence over the remote overrides coming from NS, in case both exist at the same time.
+* Any overrides set within the Loop app itself for Pre-meal or Override mode buttons will take precedence over the remote overrides coming from NS, in case both exist at the same time. In other words, your remote actions will not trump Loop-set overrides.
 
 * To use remote overrides in Loop/NS, you will need to add `openaps` to your ENABLE line in your heroku settings (you should also already have `careportal` on that same line if you are using Loop...both of those are needed for remote overrides to work). Then, to implement a remote override, you will go to your NS careportal (the plus sign up in the righthand corner) and select "temporary target" from the dropdown menu in the "Event Type".
 
