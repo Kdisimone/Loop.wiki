@@ -2,11 +2,11 @@ Early note: Since iOS 12.1 was released, you will need (at a minimum) Xcode 10.2
 
 ***
 
-_My branches are in no way to be considered official Loop releases or related to anything Tidepool Loop._ These are just me as a mom looking to make DIY tweaks to Loop for things that I consider helpful for my daughter. The work in my branches are begged, borrowed, and cloned from many others in the DIY community...special thanks in Jojo branch development to Michael Pangburn, Ken Stack, Jason Calabrese, Dragan Maksimovic, and Jan Dittmer. They are responsible for the work in the non-standard features that are contained in my JoJo branch. I simply pieced their work together in one place.
+_My branches are in **no way** to be considered official Loop releases or related to anything Tidepool Loop._ These are just me as a mom looking to make DIY tweaks to Loop for things that I consider helpful for my daughter. The work in my branches are begged, borrowed, and cloned from many others in the DIY community...special thanks in Jojo branch development to Michael Pangburn, Ken Stack, Jason Calabrese, Dragan Maksimovic, and Jan Dittmer. They are responsible for the work in the non-standard features that are contained in my JoJo branch. I simply pieced their work together in one place.
 
 ***
 
-I have a customized branches of Loop app right now that are based on Loop's current omnipod-testing branch. As with everything, read up first about what the differences are from the standard Loop app features. These are the following branches available: jojo, jojo-x15-fix
+I have a customized branches of Loop app right now that are based on Loop's current omnipod-testing branch. Anna has been running a version of this branch for about a month and some of my tester-friends have also been voluntarily testing out the branch for awhile, too. Doesn't mean there couldn't be bugs, but I'm comfortable sharing now.  As with everything, read up first about what the differences are from the standard Loop app features. These are the following branches available: jojo, jojo-x15-fix
 
 **Do not play around with my other branches (including master), as those are frequently just testing things out and may have undesirable "half-way" done things in there.**
 
@@ -31,6 +31,8 @@ I have a customized branches of Loop app right now that are based on Loop's curr
 * Apple Watch will autofill recommended bolus amount to 100% [Thanks swift for making this easy to change on my own]
 
 * A fix for the meter BG (red dot) getting uploaded to Nightscout again if you are using a Contour Next meter linked to your Medtronic Pump. Note for mmol users: The red dot will display properly as a mmol value on the graph in NS, but if you hover over the red dot, the BG value will display in mg/dL currently. This is just the way it is right now. Haven't gotten around to fixing it...but at least the red dot is back and a value you can interpret is back. [Thanks Jan for [this work](https://github.com/LoopKit/Loop/issues/783)]
+
+* Not in Jojo? Neutral temp basals. Since pod battery life is a possible factor in late-stage pod screamers, I've opted to not set neutral temp basals in Jojo branch to help preserve pod battery life. You can still edit your own code using code customizations if you'd like to bring that feature back.
 
 ## About Remote Overrides from NS
 Notes:
