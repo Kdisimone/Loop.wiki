@@ -18,7 +18,7 @@ I have a customized branches of Loop app right now that are based on Loop's curr
 
 * Integral Retrospective Correction: IRC Read up on it before building if you aren't familiar. Also, you will need to click on your BG chart and double check the slider is in the off/on position you'd like for IRC. **DO NOT FORGET TO CHECK THIS** [Thanks Dragan for this work]
 
-* Automatic updating of NS profile when settings are changed in Loop app [Thanks Jan for this work]
+* Automatic updating of NS profile when settings are changed in Loop app. Change your basals, carb ratio, or insulin sensitivity in Loop and now your NS profile will be updated to match. [Thanks Jan for this work]
 
 * New Loop and Override Pills in Nightscout: You will need to update your Nightscout site to use the dev branch of Nightscout in order to see these new pills. Directions for how to update your NS site for these new pills are on a page to the right...move your eyeballs over to the right. [Thanks to Ken and Jason for this work]
 
