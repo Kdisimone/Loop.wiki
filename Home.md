@@ -34,6 +34,8 @@ I have customized branches of Loop app right now that are based on Loop's curren
 
 * Not in Jojo? Neutral temp basals. Since pod battery life is a possible factor in late-stage pod screamers, I've opted to not set neutral temp basals in Jojo branch to help preserve pod battery life. You can still edit your own code using code customizations if you'd like to bring that feature back.
 
+## Jojo-x15-fix
+
 ## About Remote Overrides from NS
 Notes:
 
