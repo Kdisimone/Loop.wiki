@@ -1,47 +1,48 @@
-Early note: Since iOS 12 was released, you will need (at a minimum) Xcode 10.1 and macOS 10.13.6 to build...so you may need to update your Xcode and/or macOS. Just an FYI. As always, you can use the LoopDocs to help troubleshoot build errors.
+Early note: Since iOS 12.1 was released, you will need (at a minimum) Xcode 10.2 and macOS 10.14.3 to build...so you may need to update your Xcode and/or macOS.  Please check the Update App page in Loopdocs.org and make sure you've done the two blue boxes of initial work if you haven't updated in awhile...there's an easy step to miss because it's new. NOTE: You may need to do a `carthage update` before building... You can follow the directions in the LoopDocs Build Errors page if you run into problems.
 
-I have a customized branches of Loop app right now that are based on Loop 1.9.4. As with everything, read up first about what the differences are from the standard Loop app features.
+***
 
-These are the following branches that are available: anna, spike-master
+_My branches are in no way to be considered official Loop releases or related to anything Tidepool Loop._ These are just me as a mom looking to make DIY tweaks to Loop for things that I consider helpful for my daughter. The work in my branches are begged, borrowed, and cloned from many others in the DIY community...special thanks in Jojo branch development to Michael Pangburn, Ken Stack, Jason Calabrese, Dragan Maksimovic, and Jan Dittmer. They are responsible for the work in the non-standard features that are contained in my JoJo branch. I simply pieced their work together in one place.
 
-Do not play around with my other branches (including master), as those are frequently just testing things out and may have undesirable "half-way" done things in there. Follow the directions on the photo below. The screen below can be found by clicking here.
+***
 
-NOTE: You may need to do a `carthage update` before building... You can follow the directions in the LoopDocs Build Errors page if you run into problems.
+I have a customized branches of Loop app right now that are based on Loop's current omnipod-testing branch. As with everything, read up first about what the differences are from the standard Loop app features. These are the following branches available: jojo, jojo-x15-fix
 
-![](https://github.com/kdisimone/images/raw/master/download.png)
+**Do not play around with my other branches (including master), as those are frequently just testing things out and may have undesirable "half-way" done things in there.**
 
-## Anna
-* Integral Retrospective Correction IRC Read up on it before building if you aren't familiar. Also, you will need to click on your BG chart turn on the slider for Integral Retrospective Correction if you want it on. Retrospective Correction will automatically be turned on in my Anna branch.
+## JoJo
 
-* Automatic updating of NS profile when settings are changed in Loop app
+[Download Jojo branch](https://github.com/Kdisimone/Loop/archive/jojo.zip)
 
-* expanded NS Loop pill info : NS's Loop pill will now display active BG targets and EventualBG outside the pill so that you don't have to click-to-read
+* Overrides: Oh boy...this is a big one. Overrides in the place of the old "workout mode" are in this branch. This is the updated version from what used to be in Holly branch. As this is still in testing mode...please, as before...watch behaviors of Loop carefully as you use an override. Please report any odd behaviors, if you see them. Overrides are in 10% increments. Overrides require an emoji "symbol" and name before you will be allowed to save them. Override presets are made in your Loop settings, in the last row just below where you enter your Insulin Sensitivities. Overrides will also be actionable from the Apple Watch. [Thanks Michael for this work]
 
-* Initial Insulin Delay: modified the exponential insulin curves to include a 10-min delay for fiasp to begin, 20-min delay for rapid-acting. This accounts for the time it takes to administer the bolus, be absorbed by the body and begin working.
+* Integral Retrospective Correction: IRC Read up on it before building if you aren't familiar. Also, you will need to click on your BG chart and double check the slider is in the off/on position you'd like for IRC. **DO NOT FORGET TO CHECK THIS** [Thanks Dragan for this work]
 
-* Bolus guard is lowered to 55 (separate from suspend threshold)
+* Automatic updating of NS profile when settings are changed in Loop app [Thanks Jan for this work]
 
-* Neutral temp basals are set and loop will not reuse existing basals (Loop pill will refresh in NS as a result)
+* New Loop and Override Pills in Nightscout: You will need to update your Nightscout site to use the dev branch of Nightscout in order to see these new pills. Directions for how to update your NS site for these new pills are on a page to the right...move your eyeballs over to the right. [Thanks to Ken and Jason for this work]
 
-* Temp Targets are read and implemented from NS...please read additional info in section below.
+* Initial Insulin Delay: modified the exponential insulin curves to include a 10-min delay for fiasp to begin, 20-min delay for rapid-acting. This accounts for the time it takes to administer the bolus, be absorbed by the body and begin working. [Thanks to Ken for this work]
 
-* Apple Watch will autofill recommended bolus amount to 100%
+* Bolus guard is lowered to 55 (separate from suspend threshold) [Thanks to ?? can't remember, I've had this going for a very long time]
 
-* A fix for the meter BG (red dot) getting uploaded to Nightscout again if you are using a Contour Next meter linked to your Medtronic Pump. Note for mmol users: The red dot will display properly as a mmol value on the graph in NS, but if you hover over the red dot, the BG value will display in mg/dL currently. This is just the way it is right now. Haven't gotten around to fixing it...but at least the red dot is back and a value you can interpret is back.
+* Remote Temp Overrides implemented from NS...**please read additional info in section below**. [Thanks Ken for this work]
 
-## spike-master
+* Apple Watch will autofill recommended bolus amount to 100% [Thanks swift for making this easy to change on my own]
 
-Spike integrations have been removed. Sorry.
+* A fix for the meter BG (red dot) getting uploaded to Nightscout again if you are using a Contour Next meter linked to your Medtronic Pump. Note for mmol users: The red dot will display properly as a mmol value on the graph in NS, but if you hover over the red dot, the BG value will display in mg/dL currently. This is just the way it is right now. Haven't gotten around to fixing it...but at least the red dot is back and a value you can interpret is back. [Thanks Jan for [this work](https://github.com/LoopKit/Loop/issues/783)]
 
-## About Remote Temp Targets from NS
+## About Remote Overrides from NS
 Notes:
 
-* Any locally set overrides for Pre-meal or Workout mode buttons on Loop will take precendence over the remote temp targets in NS, in case both exist at the same time.
+* Any locally-set overrides for Pre-meal or Override mode buttons on Loop will take precedence over the remote overrides coming from NS, in case both exist at the same time.
 
-* To use remote temp targets in Loop/NS, you will need to add "openaps" (no quotes) to your ENABLE line in your heroku settings (you should also already have careportal on that same line if you are using Loop...both of those are needed for remote temp targets to work). Then, to implement a remote temp target, you will go to your NS careportal (the plus sign up in the righthand corner) and select "temporary target" from the dropdown menu in the "Event Type".
+* To use remote overrides in Loop/NS, you will need to add `openaps` to your ENABLE line in your heroku settings (you should also already have `careportal` on that same line if you are using Loop...both of those are needed for remote overrides to work). Then, to implement a remote override, you will go to your NS careportal (the plus sign up in the righthand corner) and select "temporary target" from the dropdown menu in the "Event Type".
 
-* Ignore the override correction range line in Loop that says "Nightscout" in terms of function...it is merely displaying the last implemented remote temp target. It is display only.
+* When entering a remote override in careportal, make sure you note the high-low BG range's order is backwards from Loop's usual low-high BG range order. Also, if you want to add an overall insulin needs adjustment as part of the remote override, you can add that in the Notes field of the temporary target. Simply enter `120` for example if you want a 120% of your overall insulin needs. Keep the adjustments in 10% increments similar to how overrides are selected within the Loop app.
 
-* The Looping iPhone must have internet access for the remote temp targets to work. Loop will not be able to "see" remote temp targets being enacted/canceled unless the iPhone has cell coverage or wifi access and the NS site is working.
+* You will also need an override preset setup in Loop named `NSRemote` for this to work. Capitals and lowercase lettering is important, use exactly as I've written it `NSRemote`. You can put whatever you want on the other lines for the preset...just important that the name matches. The values (such as BG targets and overall insulin needs) in that override will be over-written by whatever the last remote override received was...so those values will be changing all the time when you use remote overrides from Nightscout. You will not be tapping that NSRemote locally anyways...that is only there as a placeholder for the remote overrides to write to for Loop to use.
 
-* The Looping iPhone will post a notification to the Looper that a remote temp target has been set, and the remote temp target will display on the BG chart in the main Loop display.
+* The Loop iPhone must have internet access for the remote overrides to work. Loop will not be able to "see" remote overrides being enacted/canceled unless the iPhone has cell coverage or wifi access and the NS site is working.
+
+* The Looping iPhone will post a notification to the Looper that a remote override has been set, and the remote override will display on the BG chart in the main Loop display.
