@@ -1,3 +1,5 @@
+FIRST...thank you so much to Jason Calabrese and Ken Stack for working on this new implementation!
+
 If you are using the JoJo branch and want to see the new pill layout...you will need to do three things:
 
 1. Add `override` to your ENABLE line in Heroku settings
