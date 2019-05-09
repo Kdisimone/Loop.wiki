@@ -65,7 +65,7 @@ So what is new with the updated NS and JoJo?
 
 1. For podders, the pump reservoir will display `50+` rather than nothing when pod is over 50 units full
 
-2. There is a new squiggle line in the Loop pill box that will be pointing to your Eventual BG value from Loop. So, at a glance, you'll know what eventual BG Loop is predicting in 6 hours time.
+2. There is a new squiggle line in the Loop pill box that will be pointing to your Eventual BG value from Loop. So, at a glance, you'll know what eventual BG Loop is predicted to be in 6 hours time. This helps if you are wondering why Loop might be taking certain actions...as temp basal recommendations depend on your eventual BG (and predicted BG curve and suspend threshold).
 
 3. When overrides are active (and you've done the steps above), your override pill box will show BG targets, overall insulin needs %, and the time for when the override is due to expire. If the override is set indefinitely, there will be an infinity symbol.
 
