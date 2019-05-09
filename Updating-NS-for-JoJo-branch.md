@@ -34,9 +34,13 @@ Once you get that all pull-requested and merged...move onto the next step.
 ## Deploy your new `dev` branch
 
 Now login to heroku again and this time open the `Deploy` tab.
+
 Scroll to the very bottom of that screen where it says "Manual Deploy"
+
 Choose the `dev` branch from the dropdown menu to select a branch to deploy
+
 Click the black "deploy branch" button and wait until it finishes
+
 ALL DONE
 
 ***
