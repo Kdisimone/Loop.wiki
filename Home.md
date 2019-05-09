@@ -20,7 +20,7 @@ I have customized branches of Loop app right now that are based on Loop's curren
 
 * Automatic updating of NS profile when settings are changed in Loop app. Change your basals, carb ratio, or insulin sensitivity in Loop and now your NS profile will be updated to match. [Thanks Jan for this work]
 
-* New Loop and Override Pills in Nightscout: You will need to update your Nightscout site to use the dev branch of Nightscout in order to see these new pills. Directions for how to update your NS site for these new pills are on a page to the right...move your eyeballs over to the right. [Thanks to Ken and Jason for this work]
+* New Loop and Override Pills in Nightscout: You will need to update your Nightscout site to use the dev branch of Nightscout in order to see these new pills. Directions for how to update your NS site for these new pills are on [on that page to the right](https://github.com/Kdisimone/Loop/wiki/Updating-NS-for-JoJo-branch)...move your eyeballs over to the right. [Thanks to Ken and Jason for this work]
 
 * Initial Insulin Delay: modified the exponential insulin curves to include a 10-min delay for fiasp to begin, 20-min delay for rapid-acting. This accounts for the time it takes to administer the bolus, be absorbed by the body and begin working. [Thanks to Ken for this work]
 
