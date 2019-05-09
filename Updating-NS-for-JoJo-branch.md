@@ -6,6 +6,8 @@ If you are using the JoJo branch and want to see the new pill layout...you will 
 
 3. Deploy your updated `dev` branch in your Heroku control panel
 
+4. Turn on your override plugin
+
 ## Add override to your ENABLE line
 
 Login to your Heroku site.
@@ -41,9 +43,28 @@ Choose the `dev` branch from the dropdown menu to select a branch to deploy
 
 Click the black "deploy branch" button and wait until it finishes
 
+## Turn on your override plugin
+
+In your NS site, click on the settings (the three horizontal lines in the upper right corner)
+
+Scroll down to the plugins. 
+
+Click on the `override` box to turn it on. 
+
+Press the Save button.
+
 ALL DONE
 
 ***
 
+So what is new with the updated NS and JoJo?
+
+1. For podders, the pump reservoir will display `50+` rather than nothing when pod is over 50 units full
+
+2. There is a new squiggle line in the Loop pill box that will be pointing to your Eventual BG value from Loop. So, at a glance, you'll know what eventual BG Loop is predicting in 6 hours time.
+
+3. When overrides are active (and you've done the steps above), your override pill box will show BG targets, overall insulin needs %, and the time for when the override is due to expire. If the override is set indefinitely, there will be an infinity symbol.
+
+4. When no overrides are active, the override pill described above will not show.
 
 ***
