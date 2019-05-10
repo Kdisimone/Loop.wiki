@@ -1,4 +1,10 @@
-Early note: Since iOS 12.1 was released, you will need (at a minimum) Xcode 10.2 and macOS 10.14.3 to build...so you may need to update your Xcode and/or macOS.  Please check the Update App page in Loopdocs.org and make sure you've done the two blue boxes of initial work if you haven't updated in awhile...there's an easy step to miss because it's new. NOTE: You may need to do a `carthage update` before building... You can follow the directions in the LoopDocs Build Errors page if you run into problems.
+Early note: Since iOS 12.1 was released, you will need (at a minimum) Xcode 10.2 and macOS 10.14.3 to build...so you may need to update your Xcode and/or macOS.  Please check the Update App page in Loopdocs.org and make sure you've done the two blue boxes of initial work if you haven't updated in awhile...there's an easy step to miss because it's new. You can follow the directions in the LoopDocs Build Errors page if you run into problems. 
+
+If you already have built Loop previously using the same computer...you may need to do two things...
+
+* [update carthage by using the second blue box's directions here](https://loopkit.github.io/loopdocs/build/update/updating/#step-1-update-macos-and-xcode)
+
+* if your build fails (after making sure you've done the step above), you probably need to [run carthage update as described here](https://loopkit.github.io/loopdocs/build/build_errors/#no-such-module-loopkit), noting that your download folder will be called `loop-jojo`.
 
 ***
 
