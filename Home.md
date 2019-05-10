@@ -6,6 +6,9 @@ If you already have built Loop previously using the same computer...you will lik
 
 * if your build fails (after making sure you've done the step above), you probably need to [run carthage update as described here](https://loopkit.github.io/loopdocs/build/build_errors/#no-such-module-loopkit), noting that your download folder will be called `loop-jojo`.
 
+But, basically, building JoJo branch is pretty much like the process that is described in the Update App page in Loop docs, except that you are downloading JoJo from the link below and [opening that download in Step 3](https://loopkit.github.io/loopdocs/build/update/updating/#step-3-open-in-xcode-sign-targets).
+
+
 ***
 
 _My branches are in **no way** to be considered official Loop releases or related to anything Tidepool Loop._ These are just me as a mom looking to make DIY tweaks to Loop for things that I consider helpful for my daughter. The work in my branches are begged, borrowed, and cloned from many others in the DIY community...special thanks in Jojo branch development to Michael Pangburn, Ken Stack, Jason Calabrese, Dragan Maksimovic, and Jan Dittmer. They are responsible for the work in the non-standard features that are contained in my JoJo branch. I simply pieced their various work products together in one place.
