@@ -63,7 +63,7 @@ ALL DONE
 
 So what is new with the updated NS and JoJo?
 
-1. For podders, the pump reservoir will display `50+` rather than nothing when pod is over 50 units full
+1. For podders, the pump reservoir will display `50+` rather than nothing when pod is over 50 units full. In the event that a Loop misses an upload or pod reading for 15 minutes...the pill may default to showing 50+ units again...this is a known issue and will be addressed in Loop code during subsequent updates.
 
 2. There is a new squiggle line in the Loop pill box that will be pointing to your Eventual BG value from Loop. So, at a glance, you'll know what eventual BG Loop is predicted to be in 6 hours time. This helps if you are wondering why Loop might be taking certain actions...as temp basal recommendations depend on your eventual BG (and predicted BG curve and suspend threshold).
 
