@@ -31,7 +31,7 @@ Copy and paste this line into a new tab on your internet browser:
 
 BUT REPLACE THE `your-github-name` with your actual github account name. Like mine is `kdisimone`.
 
-That will bring up some green button boxes that ask if you want to create a pull request...yes, you want to do that. It should say they can be automatically and ask you to create the pull request. Do it. And then "merge" the pull request at the next green box prompt.
+That will bring up some green button boxes that ask if you want to create a pull request...yes, you want to do that. It should say they can be automatically and ask you to create the pull request. Do it. And then "merge" the pull request at the next green box prompt. 
 
 Once you get that all pull-requested and merged...move onto the next step.
 
@@ -41,7 +41,7 @@ Now login to heroku again and this time open the `Deploy` tab.
 
 Scroll to the very bottom of that screen where it says "Manual Deploy"
 
-Note: If your site doesn't have a "manual deploy" section at the bottom, then you need to connect your site to github. Click on the github logo and connect to your Github account and then your cgm-remote-monitor as the repo you'll connect to.
+Note: If your site doesn't have a "manual deploy" section at the bottom, then you need to connect your site to Github. Click on the Github logo and connect to your Github account and then your cgm-remote-monitor as the repo-name to search and connect to. After you finish that connection, the Manual Deploy button and dropdown menu of branches will appear at bottom of screen to continue with.
 
 ![](https://github.com/Kdisimone/images/blob/master/github.png)
 
