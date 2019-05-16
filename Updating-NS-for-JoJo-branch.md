@@ -41,6 +41,10 @@ Now login to heroku again and this time open the `Deploy` tab.
 
 Scroll to the very bottom of that screen where it says "Manual Deploy"
 
+Note: If your site doesn't have a "manual deploy" section at the bottom, then you need to connect your site to github. Click on the github logo and connect to your Github account and then your cgm-remote-monitor as the repo you'll connect to.
+
+![](https://github.com/Kdisimone/images/blob/master/github.png)
+
 Choose the `dev` branch from the dropdown menu to select a branch to deploy
 
 Click the black "deploy branch" button and wait until it finishes
