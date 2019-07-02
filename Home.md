@@ -47,7 +47,7 @@ I have customized branches of Loop app right now that are based on Loop's curren
 
 [Download jojo-beeps branch](https://github.com/Kdisimone/Loop/archive/jojo-beeps.zip)
 
-This branch has all the features of JoJo branch, but adds a confirmation beep on the pod at the beginning and end of a bolus so that you have an audible confirmation of the bolus command being received by the pod and completed.
+This branch has all the features of JoJo branch, but adds a confirmation beep on the pod at the beginning and end of a bolus so that you have an audible confirmation of the bolus command being received by the pod and completed. Thank you Joe Moran!!
 
 ## Jojo-x15-fix
 
