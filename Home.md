@@ -4,7 +4,7 @@ If you already have built Loop previously using the same computer...you will lik
 
 * [update carthage by using the second blue box's directions here](https://loopkit.github.io/loopdocs/build/update/updating/#step-1-update-macos-and-xcode), this step is necessary only once and only if you haven't done it within the last month or so. This is a recent udpate, relatively speaking. So some people will have already done it. Doing it twice will not hurt anything though.
 
-* if your build fails (after making sure you've done the step above), you probably need to [run carthage update as described here](https://loopkit.github.io/loopdocs/build/build_errors/#no-such-module-loopkit), noting that your download folder will be called `loop-jojo`.
+* if your build fails (after making sure you've done the step above), you probably need to [run carthage update as described here](https://loopkit.github.io/loopdocs/build/build_errors/#no-such-module-loopkit), noting that your download folder will be called `loop-jojo` or `loop-jojo-beeps`.
 
 But, basically, building JoJo branch is pretty much like the process that is described in the Update App page in Loop docs, except that you are downloading JoJo from the link below and [opening that download in Step 3](https://loopkit.github.io/loopdocs/build/update/updating/#step-3-open-in-xcode-sign-targets).
 
@@ -15,7 +15,7 @@ _My branches are in **no way** to be considered official Loop releases or relate
 
 ***
 
-I have customized branches of Loop app right now that are based on Loop's current omnipod-testing branch. My daughter has been running a version of this branch for about a month and some of my tester-friends have also been voluntarily testing out the branch for awhile, too. Doesn't mean there couldn't be bugs, but I'm comfortable sharing now.  As with everything, read up first about what the differences are from the standard Loop app features. These are the following branches available: jojo, jojo-x15-fix
+I have customized branches of Loop app right now that are based on Loop's current omnipod-testing branch. My daughter has been running a version of this branch for about a month and some of my tester-friends have also been voluntarily testing out the branch for awhile, too. Doesn't mean there couldn't be bugs, but I'm comfortable sharing now.  As with everything, read up first about what the differences are from the standard Loop app features. These are the following branches available: jojo, jojo-x15-fix, jojo-beeps
 
 **Do not play around with my other branches (including master), as those are frequently just testing things out and may have undesirable "half-way" done things in there.**
 
@@ -42,6 +42,12 @@ I have customized branches of Loop app right now that are based on Loop's curren
 * A fix for the meter BG (red dot) getting uploaded to Nightscout again if you are using a Contour Next meter linked to your Medtronic Pump. Note for mmol users: The red dot will display properly as a mmol value on the graph in NS, but if you hover over the red dot, the BG value will display in mg/dL currently. This is just the way it is right now. Haven't gotten around to fixing it...but at least the red dot is back and a value you can interpret is back. [Thanks Jan for [this work](https://github.com/LoopKit/Loop/issues/783)]
 
 * Not in Jojo? Neutral temp basals. Since pod battery life is a possible factor in late-stage pod screamers, I've opted to not set neutral temp basals in Jojo branch to help preserve pod battery life. You can still edit your own code using code customizations if you'd like to bring that feature back.
+
+## JoJo-Beeps
+
+[Download jojo-beeps branch](https://github.com/Kdisimone/Loop/archive/jojo-beeps.zip)
+
+This branch has all the features of JoJo branch, but adds a confirmation beep on the pod at the beginning and end of a bolus so that you have an audible confirmation of the bolus command being received by the pod and completed.
 
 ## Jojo-x15-fix
 
