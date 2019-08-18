@@ -14,7 +14,7 @@ I have customized branches of Loop app right now that are based on Loop's curren
 
 Do not play around with my other branches (including master), as those are frequently just testing things out and may have undesirable "half-way" done things in there.
 
-JoJo
+## JoJo
 Download Jojo branch
 
 Overrides: Oh boy...this is a big one. Overrides in the place of the old "workout mode" are in this branch. This is the updated version from what used to be in Holly branch. As this is still in testing mode...please, as before...watch behaviors of Loop carefully as you use an override. Please report any odd behaviors, if you see them. Overrides are in 10% increments. Overrides require an emoji "symbol" and name before you will be allowed to save them. Override presets are made in your Loop settings, in the last row just below where you enter your Insulin Sensitivities. Overrides will also be actionable from the Apple Watch. [Thanks Michael for this work...his introductory video to overrides is here. ]
@@ -37,15 +37,10 @@ A fix for the meter BG (red dot) getting uploaded to Nightscout again if you are
 
 Not in Jojo? Neutral temp basals. Since pod battery life is a possible factor in late-stage pod screamers, I've opted to not set neutral temp basals in Jojo branch to help preserve pod battery life. You can still edit your own code using code customizations if you'd like to bring that feature back.
 
-JoJo-Beeps
+## JoJo-Beeps
 Download jojo-beeps branch
 
 This branch has all the features of JoJo branch, but adds a confirmation beep on the pod at the beginning and end of a bolus so that you have an audible confirmation of the bolus command being received by the pod and completed. Thank you Joe Moran!!
-
-Jojo-x15-fix
-Download Jojo-x15-fix branch
-
-If you have one of the x15 medtronic pumps that produce an errant "Bolus may have failed" message at each successful bolus...you can use this branch to suppress that errant message. Otherwise, this is exactly the same as the other Jojo branch stuff listed above.
 
 About Remote Overrides from NS
 Notes:
